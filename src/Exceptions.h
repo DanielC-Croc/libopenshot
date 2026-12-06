@@ -15,6 +15,7 @@
 
 #include <string>
 #include <cstring>
+#include <cstdint>  // int64_t (GCC 16 no longer provides it transitively)
 
 namespace openshot {
 
